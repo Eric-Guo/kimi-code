@@ -8,6 +8,17 @@ packages:
   - tests/e2e
   - docs
 
+allowBuilds:
+  "@vscode/vsce-sign": true
+  core-js: true
+  core-js-pure: true
+  electron-winstaller: true
+  esbuild: true
+  keytar: true
+  msw: true
+  node-pty: true
+  protobufjs: true
+  tree-sitter-bash: true
 catalog:
   zod: 4.3.6
 
